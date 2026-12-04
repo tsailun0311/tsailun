@@ -4,16 +4,14 @@
 {% endblock %}
 {% block content %}
 {% set menu2 = ["底層邊塊", "底層角塊", "中間層", "黃色邊塊", "黃色角塊", "頂層角塊","頂層邊塊"] %}
-<div class="container">
-	<div class="row px-2">
-		{% for i in range(menu2|length) %}
-		<div class="col col-4 col-sm-3 col-lg-2 col-xxl-1 p-0">
-			<div class="menutable">
-				<a href="#c{{loop.index}}">{{menu2[i]}}</a>
-			</div>
+<div class="row px-2 mx-0">
+	{% for i in range(menu2|length) %}
+	<div class="col col-4 col-sm-3 col-lg-2 col-xxl-1 p-0">
+		<div class="menutable">
+			<a href="#c{{loop.index}}">{{menu2[i]}}</a>
 		</div>
-		{% endfor %}
 	</div>
+	{% endfor %}
 </div>
 <p><span class="big">LBL</p>
 <ul class="px-2">
@@ -28,243 +26,228 @@
 </ul>
 <p><span class="big" id="c1"><i class="bi bi-1-square-fill pe-1"></i>底層邊塊</span><i
 		class="bi bi-lightbulb ms-2"></i><strong>無須公式</strong>，靠空間概念。</p>
-<div class="container-fluid">
-	<div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6">
-		<div class="col">
-			<div class="progress">
-				<div class="progress-bar bg-primary" role="progressbar" style="width: 20%;" aria-valuenow="20" aria-valuemin="0"
-					aria-valuemax="100">4/20</div>
-			</div>
-			<div class="nocube">
-				<script>AnimCube3("facelets=lwlwwwlwlllllllllllllgglllllllbblllllollolllllllrrllll&buttonbar=0")</script>
-			</div>
+<div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6 mx-0">
+	<div class="col">找這4塊
+		<div class="nocube">
+			<script>AnimCube3("facelets=lwlwdwlwllllldlllllllgdlllllllbdlllllolldlllllllrdllll&buttonbar=0&demo=#&move=U U U U&speed=30")</script>
 		</div>
-		<div class="col">觀察這4塊
-			<div class="nocube">
-				<script>AnimCube3("facelets=lwlwdwlwllllldlllllllgdlllllllbdlllllolldlllllllrdllll&buttonbar=0")</script>
-			</div>
+	</div>
+	<div class="col">錯誤狀態
+		<div class="nocube">
+			<script>AnimCube3("facelets=lwlwwwlwlllllllllllllgrlllllllbblllllollolllllllrgllll&buttonbar=0")</script>
 		</div>
-		<div class="col">錯誤狀態
-			<div class="nocube">
-				<script>AnimCube3("facelets=lwlwwwlwlllllllllllllgrlllllllbblllllollolllllllrgllll&buttonbar=0")</script>
-			</div>
+	</div>
+	<div class="col">轉完之後<strong>朝下</strong>
+		<div class="nocube">
+			<script>AnimCube3("facelets=lwlwwwlwlllllyllllllloolllllllrrlllllbllblllllllggllll&buttonbar=0&initmove=x2")</script>
 		</div>
-		<div class="col">轉完之後<strong>朝下</strong>
-			<div class="nocube">
-				<script>AnimCube3("facelets=lwlwwwlwlllllylllllllgglllllllbblllllollolllllllrrllll&buttonbar=0&initmove=x y z")</script>
-			</div>
+	</div>
+	<div class="col">
+		<div class="progress">
+			<div class="progress-bar bg-primary" role="progressbar" style="width: 20%;" aria-valuenow="20" aria-valuemin="0"
+				aria-valuemax="100">4/20</div>
+		</div>
+		<div class="nocube">
+			<script>AnimCube3("facelets=lwlwwwlwlllllyllllllloolllllllrrlllllbllblllllllggllll&buttonbar=0&initmove=x2")</script>
 		</div>
 	</div>
 </div>
 <p class="mx-2">如果真的沒想法，可以參考<a href="/cross">CFOP CROSS</a>。</p>
 <p><span class="big" id="c2"><i class="bi bi-2-square-fill pe-1"></i>底層角塊</span><i
 		class="bi bi-lightbulb ms-2"></i>從這步開始白色面固定朝下。</p>
-<div class="container-fluid">
-	<div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6">
-		<div class="col">
-			<div class="progress">
-				<div class="progress-bar bg-primary" role="progressbar" style="width: 40%;" aria-valuenow="40" aria-valuemin="0"
-					aria-valuemax="100">8/20</div>
-			</div>
-			<div class="nocube">&nbsp;
-				<script>AnimCube3("facelets=llllyllllwwwwwwwwwllrlrrllrlloloollollllblbbbllglggllg&buttonbar=0")</script>
-			</div>
+<div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6 mx-0">
+	<div class="col">找這4塊<br>&nbsp;
+		<div class="nocube">
+			<script>AnimCube3("facelets=rlwldlolwldldddldlwlllddbllrlllddgllblwldlldlolllddgll&buttonbar=0&demo=#&move=U U U U&speed=30")</script>
 		</div>
-		<div class="col">觀察這4塊<br>&nbsp;
-			<div class="nocube">
-				<script>AnimCube3("facelets=lllldllllwdwdddwdwllrlddllrllolddllolllldlbdbllglddllg&buttonbar=0")</script>
-			</div>
+	</div>
+	<div class="col">白朝右<br>&nbsp;
+		<div class="cube">
+			<script>AnimCube3("facelets=llllylllllwlwwwwwlllllmmllmlllloolllllllbllblllplpplll&move=R U R'")</script>
 		</div>
-		<div class="col">白朝右<br>&nbsp;
-			<div class="cube">
-				<script>AnimCube3("facelets=llllylllllwlwwwwwlllllmmllmlllloolllllllbllblllplpplll&move=R U R'")</script>
-			</div>
+	</div>
+	<div class="col">白朝上<br>&nbsp;
+		<div class="cube">
+			<script>AnimCube3("facelets=llllylllllwlwwwwwlllllmmllmlllloolllllllbllblllplpplll&move=R U2 R' U' R U R'")</script>
 		</div>
-		<div class="col">白朝上<br>&nbsp;
-			<div class="cube">
-				<script>AnimCube3("facelets=llllylllllwlwwwwwlllllmmllmlllloolllllllbllblllplpplll&move=R U2 R' U' R U R'")</script>
-			</div>
+	</div>
+	<div class="col">白朝自己<br>&nbsp;
+		<div class="cube">
+			<script>AnimCube3("facelets=llllylllllwlwwwwwlllllmmllmlllloolllllllbllblllplpplll&move=U R U' R'")</script>
 		</div>
-		<div class="col">白朝自己<br>&nbsp;
-			<div class="cube">
-				<script>AnimCube3("facelets=llllylllllwlwwwwwlllllmmllmlllloolllllllbllblllplpplll&move=U R U' R'")</script>
-			</div>
+	</div>
+	<div class="col">想要的角塊在底層：<br>做<strong>白朝右</strong>它就會出來
+		<div class="cube">
+			<script>AnimCube3("facelets=clllylllllwlwwwlwlclllmmllllllloolllclllbllblllllpplll&move=R U R'")</script>
 		</div>
-		<div class="col">想要的角塊在底層：<br>做<strong>白朝右</strong>它就會出來
-			<div class="cube">
-				<script>AnimCube3("facelets=clllylllllwlwwwlwlclllmmllllllloolllclllbllblllllpplll&move=R U R'")</script>
-			</div>
+	</div>
+	<div class="col">
+		<div class="progress">
+			<div class="progress-bar bg-primary" role="progressbar" style="width: 40%;" aria-valuenow="40" aria-valuemin="0"
+				aria-valuemax="100">8/20</div>
+		</div>
+		<div class="nocube">&nbsp;
+			<script>AnimCube3("facelets=llllyllllwwwwwwwwwllrlrrllrlloloollollllblbbbllglggllg&buttonbar=0")</script>
 		</div>
 	</div>
 </div>
 <p><span class="big" id="c3"><i class="bi bi-3-square-fill pe-1"></i>中間層</span></p>
-<div class="container-fluid">
-	<div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6">
-		<div class="col">
-			<div class="progress">
-				<div class="progress-bar bg-primary" role="progressbar" style="width: 60%;" aria-valuenow="60" aria-valuemin="0"
-					aria-valuemax="100">12/20</div>
-			</div>
-			<div class="nocube">&nbsp;
-				<script>AnimCube3("facelets=llllyllllwwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&buttonbar=0")</script>
-			</div>
+<div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6 mx-0">
+	<div class="col">找這4塊<br>&nbsp;
+		<div class="nocube">
+			<script>AnimCube3("facelets=lglbdrlrldddddddddlldoddlldlldbddlldlolldldddlldgddlld&buttonbar=0&demo=#&move=U U U U&speed=30")</script>
 		</div>
-		<div class="col">觀察這4塊<br>&nbsp;
-			<div class="nocube">
-				<script>AnimCube3("facelets=lllldlllldddddddddlrdlddlrdlodlddlodlllbdbdddlgdlddlgd&buttonbar=0")</script>
-			</div>
+	</div>
+	<div class="col">往右倒<br>&nbsp;
+		<div class="cube">
+			<script>AnimCube3("facelets=llllylllldddwwdwwdlldlmmlmmlldlddlldlllldldddlpplpplld&move=U R U' R' U' F' U F")</script>
 		</div>
-		<div class="col">往右倒<br>&nbsp;
-			<div class="cube">
-				<script>AnimCube3("facelets=llllylllldddwwdwwdlldlmmlmmlldlddlldlllldldddlpplpplld&move=U R U' R' U' F' U F")</script>
-			</div>
+	</div>
+	<div class="col">往左倒<br>&nbsp;
+		<div class="cube">
+			<script>AnimCube3("facelets=llllylllldddwwdwwdlldlmmlmmlldlddlldlllldldddlpplpplld&move=U' F' U F U R U' R'")</script>
 		</div>
-		<div class="col">往左倒<br>&nbsp;
-			<div class="cube">
-				<script>AnimCube3("facelets=llllylllldddwwdwwdlldlmmlmmlldlddlldlllldldddlpplpplld&move=U' F' U F U R U' R'")</script>
-			</div>
+	</div>
+	<div class="col">想要的邊塊在中間層：<br>做<strong>往右倒</strong>它就會出來
+		<div class="cube">
+			<script>AnimCube3("facelets=llllyllcldddwwdwwdlldlmmllmlldcddlldlllldldddllplpplld&move=U R U' R' U' F' U F")</script>
 		</div>
-		<div class="col">想要的邊塊在中間層：<br>做<strong>往右倒</strong>它就會出來
-			<div class="cube">
-				<script>AnimCube3("facelets=llllyllcldddwwdwwdlldlmmllmlldcddlldlllldldddllplpplld&move=U R U' R' U' F' U F")</script>
-			</div>
+	</div>
+	<div class="col">
+		<div class="progress">
+			<div class="progress-bar bg-primary" role="progressbar" style="width: 60%;" aria-valuenow="60" aria-valuemin="0"
+				aria-valuemax="100">12/20</div>
+		</div>
+		<div class="nocube">&nbsp;
+			<script>AnimCube3("facelets=llllyllllwwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&buttonbar=0")</script>
 		</div>
 	</div>
 </div>
 <p><span class="big" id="c4"><i class="bi bi-4-square-fill pe-1"></i>黃色邊塊</span><i
 		class="bi bi-lightbulb ms-2"></i>只有三種樣式：<strong>一型</strong>和<strong>L型</strong>和<strong>點型</strong>。</p>
-<div class="container-fluid">
-	<div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6">
-		<div class="col">
-			<div class="progress">
-				<div class="progress-bar bg-primary" role="progressbar" style="width: 60%;" aria-valuenow="60" aria-valuemin="0"
-					aria-valuemax="100">12/20</div>
-				<div class="progress-bar bg-info" role="progressbar" style="width: 20%" aria-valuenow="20" aria-valuemin="0"
-					aria-valuemax="100">4</div>
-			</div>
-			<div class="nocube">
-				<script>AnimCube3("facelets=lylyyylylwwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&buttonbar=0")</script>
-			</div>
+<div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6 mx-0">
+	<div class="col">觀察黃色面
+		<div class="nocube">
+			<script>AnimCube3("facelets=lllydyllldddddddddlddyddlddlddyddlddlllddddddlddlddldd&buttonbar=0&demo=#&move=U U U U&speed=30")</script>
 		</div>
-		<div class="col">觀察這4塊面
-			<div class="nocube">
-				<script>AnimCube3("facelets=lylydylyldddddddddlddlddlddlddlddlddlllddddddlddlddldd&buttonbar=0")</script>
-			</div>
+	</div>
+	<div class="col">一型
+		<div class="cube">
+			<script>AnimCube3("facelets=lylyyylyldddddddddlddlddlddlddlddlddlllddddddlddlddldd&move=F R U R' U' F'")</script>
 		</div>
-		<div class="col">一型
-			<div class="cube">
-				<script>AnimCube3("facelets=lylyyylyldddddddddlddlddlddlddlddlddlllddddddlddlddldd&move=F R U R' U' F'")</script>
-			</div>
+	</div>
+	<div class="col">L型
+		<div class="cube">
+			<script>AnimCube3("facelets=lylyyylyldddddddddlddlddlddlddlddlddlllddddddlddlddldd&move=f R U R' U' f'")</script>
 		</div>
-		<div class="col">L型
-			<div class="cube">
-				<script>AnimCube3("facelets=lylyyylyldddddddddlddlddlddlddlddlddlllddddddlddlddldd&move=f R U R' U' f'")</script>
-			</div>
+	</div>
+	<div class="col">點型：做<strong>一型</strong>變<strong>L型</strong>
+		<div class="cube">
+			<script>AnimCube3("facelets=lylyyylyldddddddddlddlddlddlddlddlddlllddddddlddlddldd&move=F R U R' U' F'&initmove=F R U R' U' F' U2")</script>
 		</div>
-		<div class="col">點型：做<strong>一型</strong>變<strong>L型</strong>
-			<div class="cube">
-				<script>AnimCube3("facelets=lylyyylyldddddddddlddlddlddlddlddlddlllddddddlddlddldd&move=F R U R' U' F'&initmove=F R U R' U' F' U2")</script>
-			</div>
+	</div>
+	<div class="col">
+		<div class="progress">
+			<div class="progress-bar bg-primary" role="progressbar" style="width: 60%;" aria-valuenow="60" aria-valuemin="0"
+				aria-valuemax="100">12/20</div>
+			<div class="progress-bar bg-info" role="progressbar" style="width: 20%" aria-valuenow="20" aria-valuemin="0"
+				aria-valuemax="100">4</div>
+		</div>
+		<div class="nocube">
+			<script>AnimCube3("facelets=lylyyylylwwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&buttonbar=0")</script>
 		</div>
 	</div>
 </div>
 <p><span class="big" id="c5"><i class="bi bi-5-square-fill pe-1"></i>黃色角塊</span><i
 		class="bi bi-lightbulb ms-2"></i>一直<strong>翻三角</strong>直到完成目標。</p>
-<div class="container-fluid">
-	<div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6">
-		<div class="col">
-			<div class="progress">
-				<div class="progress-bar bg-primary" role="progressbar" style="width: 60%;" aria-valuenow="60" aria-valuemin="0"
-					aria-valuemax="100">12/20</div>
-				<div class="progress-bar bg-info" role="progressbar" style="width: 40%" aria-valuenow="40" aria-valuemin="0"
-					aria-valuemax="100">8</div>
-			</div>
-			<div class="nocube">
-				<script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&buttonbar=0")</script>
-			</div>
+<div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6 mx-0">
+	<div class="col">觀察黃色面
+		<div class="nocube">
+			<script>AnimCube3("facelets=ldldddldldddddddddyddlddyddyddlddyddlllddddddlddlddldd&buttonbar=0&demo=#&move=U U U U&speed=30")</script>
 		</div>
-		<div class="col">觀察這4塊面
-			<div class="nocube">
-				<script>AnimCube3("facelets=ydydddydydddddddddlddlddlddlddlddlddlllddddddlddlddldd&buttonbar=0")</script>
-			</div>
+	</div>
+	<div class="col">翻三角(好的角擺左上)
+		<div class="cube">
+			<script>AnimCube3("facelets=ydydddydydddddddddlddlddlddlddlddlddlllddddddlddlddldd&move=R' U' R U' R' U2' R")</script>
 		</div>
-		<div class="col">翻三角(好的角擺左上)
-			<div class="cube">
-				<script>AnimCube3("facelets=ydydddydydddddddddlddlddlddlddlddlddlllddddddlddlddldd&move=R' U' R U' R' U2' R")</script>
-			</div>
+	</div>
+	<div class="col">非翻三角範例
+		<div class="cube">
+			<script>AnimCube3("facelets=ydydddydydddddddddlddlddlddlddlddlddlllddddddlddlddldd&move=R' U' R U' R' U2' R&initmove=R' U' R U' R' U2 R U2")</script>
 		</div>
-		<div class="col">非翻三角範例
-			<div class="cube">
-				<script>AnimCube3("facelets=ydydddydydddddddddlddlddlddlddlddlddlllddddddlddlddldd&move=R' U' R U' R' U2' R&initmove=R' U' R U' R' U2 R U2")</script>
-			</div>
+	</div>
+	<div class="col">
+		<div class="progress">
+			<div class="progress-bar bg-primary" role="progressbar" style="width: 60%;" aria-valuenow="60" aria-valuemin="0"
+				aria-valuemax="100">12/20</div>
+			<div class="progress-bar bg-info" role="progressbar" style="width: 40%" aria-valuenow="40" aria-valuemin="0"
+				aria-valuemax="100">8</div>
+		</div>
+		<div class="nocube">
+			<script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&buttonbar=0")</script>
 		</div>
 	</div>
 </div>
 <p><span class="big" id="c6"><i class="bi bi-6-square-fill pe-1"></i>頂層角塊</span><i
 		class="bi bi-lightbulb ms-2"></i>只有兩種樣式：<strong>有眼</strong>和<strong>無眼</strong>。</p>
-<div class="container-fluid">
-	<div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6">
-		<div class="col">
-			<div class="progress">
-				<div class="progress-bar bg-primary" role="progressbar" style="width: 80%;" aria-valuenow="80" aria-valuemin="0"
-					aria-valuemax="100">16/20</div>
-				<div class="progress-bar bg-info" role="progressbar" style="width: 20%" aria-valuenow="20" aria-valuemin="0"
-					aria-valuemax="100">4</div>
-			</div>
-			<div class="nocube">
-				<script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwrrrlrrrrroooloooooblbbbbbbbggglggggg&buttonbar=0")</script>
-			</div>
+<div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6 mx-0">
+	<div class="col">找這4塊
+		<div class="nocube">
+			<script>AnimCube3("facelets=ddddddddddddddddddrddlddoddoddlddrddblgddddddbddlddgdd&buttonbar=0&demo=#&move=U U U U&speed=30")</script>
 		</div>
-		<div class="col">觀察這4塊
-			<div class="nocube">
-				<script>AnimCube3("facelets=ddddddddddddddddddrddlddrddoddlddoddblbddddddgddlddgdd&buttonbar=0")</script>
-			</div>
+	</div>
+	<div class="col"><i class="bi bi-arrow-down-circle pe-1"></i>眼
+		<div class="nocube">
+			<script>AnimCube3("facelets=ddddddddddddddddddmddlddmddlddlddlddlllddddddlddlddldd&buttonbar=0")</script>
 		</div>
-		<div class="col"><i class="bi bi-arrow-down-circle pe-1"></i>眼
-			<div class="nocube">
-				<script>AnimCube3("facelets=ddddddddddddddddddmddlddmddlddlddlddlllddddddlddlddldd&buttonbar=0")</script>
-			</div>
+	</div>
+	<div class="col">有眼(<strong class="b">藍</strong>)
+		<div class="cube">
+			<script>AnimCube3("facelets=ddddddddddddddddddrddlddrddoddlddoddblbddddddgddlddgdd&move=R U2 R' U' R U2 L' U R' U' L")</script>
 		</div>
-		<div class="col">有眼
-			<div class="cube">
-				<script>AnimCube3("facelets=ddddddddddddddddddrddlddrddoddlddoddblbddddddgddlddgdd&move=R U2 R' U' R U2 L' U R' U' L")</script>
-			</div>
+	</div>
+	<div class="col">無眼：做<strong>有眼</strong>變<strong>有眼</strong>
+		<div class="cube">
+			<script>AnimCube3("facelets=ddddddddddddddddddrddlddrddoddlddoddblbddddddgddlddgdd&move=R U2 R' U' R U2 L' U R' U' L&initmove=U R U2 R' U' R U2 L' U R' U' L U2")</script>
 		</div>
-		<div class="col">無眼：做<strong>有眼</strong>變<strong>有眼</strong>
-			<div class="cube">
-				<script>AnimCube3("facelets=ddddddddddddddddddrddlddrddoddlddoddblbddddddgddlddgdd&move=R U2 R' U' R U2 L' U R' U' L&initmove=U R U2 R' U' R U2 L' U R' U' L U2")</script>
-			</div>
+	</div>
+	<div class="col">
+		<div class="progress">
+			<div class="progress-bar bg-primary" role="progressbar" style="width: 80%;" aria-valuenow="80" aria-valuemin="0"
+				aria-valuemax="100">16/20</div>
+			<div class="progress-bar bg-info" role="progressbar" style="width: 20%" aria-valuenow="20" aria-valuemin="0"
+				aria-valuemax="100">4</div>
+		</div>
+		<div class="nocube">
+			<script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwrrrlrrrrroooloooooblbbbbbbbggglggggg&buttonbar=0")</script>
 		</div>
 	</div>
 </div>
 <p><span class="big" id="c7"><i class="bi bi-7-square-fill pe-1"></i>頂層邊塊</span><i
 		class="bi bi-lightbulb ms-2"></i>一直<strong>換三邊</strong>直到完成目標。</p>
-<p class="mx-2"></p>
-<div class="container-fluid">
-	<div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6">
-		<div class="col">
-			<div class="progress">
-				<div class="progress-bar bg-primary" role="progressbar" style="width: 100%;" aria-valuenow="100"
-					aria-valuemin="0" aria-valuemax="100">恭喜完成20/20</div>
-			</div>
-			<div class="nocube">
-				<script>AnimCube3("buttonbar=0")</script>
-			</div>
+<div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6 mx-0">
+	<div class="col">找這4塊
+		<div class="nocube">
+			<script>AnimCube3("facelets=dddddddddddddddddddddbddddddddrddddddoddddddddddgddddd&buttonbar=0&demo=#&move=U U U U&speed=30")</script>
 		</div>
-		<div class="col">觀察這4塊
-			<div class="nocube">
-				<script>AnimCube3("facelets=dddddddddddddddddddddrddddddddoddddddbddddddddddgddddd&buttonbar=0")</script>
-			</div>
+	</div>
+	<div class="col">換三邊(好的邊擺對面)
+		<div class="cube">
+			<script>AnimCube3("facelets=ddddddddddddddddddrddrddrddoddoddoddbbbddddddgddgddgdd&move=z U' R U' R' U' R' U' R U R U2' z'")</script>
 		</div>
-		<div class="col">換三邊(好的邊擺對面)
-			<div class="cube">
-				<script>AnimCube3("facelets=ddddddddddddddddddrddrddrddoddoddoddbbbddddddgddgddgdd&move=z U' R U' R' U' R' U' R U R U2' z'")</script>
-			</div>
+	</div>
+	<div class="col">非換三邊範例
+		<div class="cube">
+			<script>AnimCube3("facelets=ddddddddddddddddddrddrddrddoddoddoddbbbddddddgddgddgdd&move=z U' R U' R' U' R' U' R U R U2' z'&initmove=U2 z U' R U' R' U' R' U' R U R U2' z' U2")</script>
 		</div>
-		<div class="col">非換三邊範例
-			<div class="cube">
-				<script>AnimCube3("facelets=ddddddddddddddddddrddrddrddoddoddoddbbbddddddgddgddgdd&move=z U' R U' R' U' R' U' R U R U2' z'&initmove=U2 z U' R U' R' U' R' U' R U R U2' z' U2")</script>
-			</div>
+	</div>
+	<div class="col">
+		<div class="progress">
+			<div class="progress-bar bg-primary" role="progressbar" style="width: 100%;" aria-valuenow="100" aria-valuemin="0"
+				aria-valuemax="100">恭喜完成20/20</div>
+		</div>
+		<div class="nocube">
+			<script>AnimCube3("buttonbar=0")</script>
 		</div>
 	</div>
 </div>

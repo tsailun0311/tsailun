@@ -4,109 +4,101 @@
 <script src="{{ url_for('static', filename='js/AnimCube3.js') }}" type="text/javascript"></script>
 {% endblock %}
 {% block content %}
-<div class="container">
-    <div class="row px-2">
-        {% for i in range(menu2|length) %}
-        <div class="col col-4 col-sm-3 col-lg-2 col-xxl-1 p-0">
-            <div class="menutable">
-                <a href="#c{{loop.index}}">{{menu2[i]}}</a>
-            </div>
+<div class="row px-2 mx-0">
+    {% for i in range(menu2|length) %}
+    <div class="col col-4 col-sm-3 col-lg-2 col-xxl-1 p-0">
+        <div class="menutable">
+            <a href="#c{{loop.index}}">{{menu2[i]}}</a>
         </div>
-        {% endfor %}
     </div>
+    {% endfor %}
 </div>
 <p><span class="big" id="c1">十字型</span></p>
-<div class="container-fluid">
-    <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6">
-        <div class="col">01
-            <div class="cube">
-                <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=R U' L' U R' U' L")</script>
-            </div>
+<div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6 mx-0">
+    <div class="col">01
+        <div class="cube">
+            <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=R U' L' U R' U' L")</script>
         </div>
-        <div class="col">02
-            <div class="cube">
-                <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=L' U R U' L U R'")</script>
-            </div>
+    </div>
+    <div class="col">02
+        <div class="cube">
+            <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=L' U R U' L U R'")</script>
         </div>
-        <div class="col">03
-            <div class="cube">
-                <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=R U2 R' U' R U R' U' R U' R'")</script>
-            </div>
+    </div>
+    <div class="col">03
+        <div class="cube">
+            <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=R U2 R' U' R U R' U' R U' R'")</script>
         </div>
-        <div class="col">04
-            <div class="cube">
-                <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=R U2' R2' U' R2 U' R2' U2' R")</script>
-            </div>
+    </div>
+    <div class="col">04
+        <div class="cube">
+            <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=R U2' R2' U' R2 U' R2' U2' R")</script>
         </div>
-        <div class="col">05
-            <div class="cube">
-                <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=r U R' U' L' U l F'")</script>
-            </div>
+    </div>
+    <div class="col">05
+        <div class="cube">
+            <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=r U R' U' L' U l F'")</script>
         </div>
-        <div class="col">06
-            <div class="cube">
-                <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=F' r U R' U' L' U l")</script>
-            </div>
+    </div>
+    <div class="col">06
+        <div class="cube">
+            <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=F' r U R' U' L' U l")</script>
         </div>
-        <div class="col">07
-            <div class="cube">
-                <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=R' U2' R F U' R' U' R U F'")</script>
-            </div>
+    </div>
+    <div class="col">07
+        <div class="cube">
+            <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=R' U2' R F U' R' U' R U F'")</script>
         </div>
     </div>
 </div>
 <p><span class="big" id="c2">T字型&風箏型</span></p>
-<div class="container-fluid">
-    <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6">
-        <div class="col">08 sexy move(SM)
-            <div class="cube">
-                <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=F R U R' U' F'")</script>
-            </div>
+<div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6 mx-0">
+    <div class="col">08 sexy move(SM)
+        <div class="cube">
+            <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=F R U R' U' F'")</script>
         </div>
-        <div class="col">09 Y-perm衍生
-            <div class="cube">
-                <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=R U R' U' l' U l F'")</script>
-            </div>
+    </div>
+    <div class="col">09 Y-perm衍生
+        <div class="cube">
+            <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=R U R' U' l' U l F'")</script>
         </div>
-        <div class="col">10 Y-perm衍生
-            <div class="cube">
-                <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=F R U' R' U' R U R' F'")</script>
-            </div>
+    </div>
+    <div class="col">10 Y-perm衍生
+        <div class="cube">
+            <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=F R U' R' U' R U R' F'")</script>
         </div>
-        <div class="col">11
-            <div class="cube">
-                <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=R U2 l' R' U R U' l U2' R'")</script>
-            </div>
+    </div>
+    <div class="col">11
+        <div class="cube">
+            <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=R U2 l' R' U R U' l U2' R'")</script>
         </div>
     </div>
 </div>
 <p><span class="big" id="c3">SM衍生</span></p>
-<div class="container-fluid">
-    <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6">
-        <div class="col">12
-            <div class="cube">
-                <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=F R U R' U' R U R' U' F'")</script>
-            </div>
+<div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6 mx-0">
+    <div class="col">12
+        <div class="cube">
+            <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=F R U R' U' R U R' U' F'")</script>
         </div>
-        <div class="col">13
-            <div class="cube">
-                <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=F U R U' R' F'")</script>
-            </div>
+    </div>
+    <div class="col">13
+        <div class="cube">
+            <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=F U R U' R' F'")</script>
         </div>
-        <div class="col">14
-            <div class="cube">
-                <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=F U R U' R' U R U' R' F'")</script>
-            </div>
+    </div>
+    <div class="col">14
+        <div class="cube">
+            <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=F U R U' R' U R U' R' F'")</script>
         </div>
-        <div class="col">15
-            <div class="cube">
-                <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=R' U' F' U F R")</script>
-            </div>
+    </div>
+    <div class="col">15
+        <div class="cube">
+            <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=R' U' F' U F R")</script>
         </div>
-        <div class="col">16
-            <div class="cube">
-                <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=F' L' U' L U L' U' L U F")</script>
-            </div>
+    </div>
+    <div class="col">16
+        <div class="cube">
+            <script>AnimCube3("facelets=yyyyyyyyywwwwwwwwwlrrlrrlrrloolooloolllbbbbbblgglgglgg&move=F' L' U' L U L' U' L U F")</script>
         </div>
     </div>
 </div>

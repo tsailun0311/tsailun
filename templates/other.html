@@ -7,258 +7,260 @@
 <script src="{{ url_for('static', filename='js/AnimCube5.js') }}" type="text/javascript"></script>
 {% endblock %}
 {% block content %}
-<div class="container">
-    <div class="row px-2">
-        {% for i in range(menu2|length) %}
-        <div class="col col-4 col-sm-3 col-lg-2 col-xxl-1 p-0">
-            <div class="menutable">
-                <a href="#c{{loop.index}}">{{menu2[i]}}</a>
-            </div>
+<div class="row px-2 mx-0">
+    {% for i in range(menu2|length) %}
+    <div class="col col-4 col-sm-3 col-lg-2 col-xxl-1 p-0">
+        <div class="menutable">
+            <a href="#c{{loop.index}}">{{menu2[i]}}</a>
         </div>
-        {% endfor %}
     </div>
+    {% endfor %}
 </div>
 <p><span class="big" id="c1">特殊造型</span></p>
-<div class="container-fluid">
-    <p class="mx-2"><i class="bi bi-1-square-fill pe-1"></i>中心有方向型</p>
-    <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6">
-        <div class="col">單面中心旋轉180度
-            <div class="cube">
-                <script>AnimCube3("hint=0&supercube=1&move=Ra U2 Ra' U Ra U2 Ra' U")</script>
+<div class="row row-cols-1 row-cols-lg-2 row-cols-xl-3 mx-0">
+    <div class="col">
+        <p style="text-align: left"><i class="bi bi-1-square-fill pe-1"></i>中心有方向型</p>
+        <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-2">
+            <div class="col">單面中心旋轉180度
+                <div class="cube">
+                    <script>AnimCube3("hint=0&supercube=1&move=Ra U2 Ra' U Ra U2 Ra' U")</script>
+                </div>
             </div>
-        </div>
-        <div class="col">相鄰兩面中心旋轉90度
-            <div class="cube">
-                <script>AnimCube3("hint=0&supercube=1&move=Us' Rs Fs' U' Fs Rs' Us F")</script>
+            <div class="col">相鄰兩面中心旋轉90度
+                <div class="cube">
+                    <script>AnimCube3("hint=0&supercube=1&move=Us' Rs Fs' U' Fs Rs' Us F")</script>
+                </div>
             </div>
         </div>
     </div>
-    <p class="mx-2"><i class="bi bi-2-square-fill pe-1"></i>空心型</p>
-    <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6">
-        <div class="col">鄰邊互換
-            <div class="nocube">
-                <script>AnimCube3("&move=M' U M' U M' U' M' U' M' U2 M' U' M' U'&facelets=yyyykyyyywwwwkwwwwrrrrkrrrrooookoooobbbbkbbbbggggkgggg")</script>
+    <div class="col">
+        <p style="text-align: left"><i class="bi bi-2-square-fill pe-1"></i>空心型</p>
+        <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-2">
+            <div class="col">鄰邊互換
+                <div class="cube">
+                    <script>AnimCube3("move=M' U M' U M' U' M' U' M' U2 M' U' M' U'&facelets=yyyykyyyywwwwkwwwwrrrrkrrrrooookoooobbbbkbbbbggggkgggg")</script>
+                </div>
             </div>
-        </div>
-        <div class="col">對邊互換
-            <div class="nocube">
-                <script>AnimCube3("initmove=z' x2&move=F L R' B U2 D' F U L' U' L R' D' F' R'&facelets=yyyykyyyywwwwkwwwwrrrrkrrrrooookoooobbbbkbbbbggggkgggg")</script>
+            <div class="col">對邊互換
+                <div class="cube">
+                    <script>AnimCube3("initmove=z' x2&move=F L R' B U2 D' F U L' U' L R' D' F' R'&facelets=yyyykyyyywwwwkwwwwrrrrkrrrrooookoooobbbbkbbbbggggkgggg")</script>
+                </div>
             </div>
         </div>
     </div>
 </div>
 <p><span class="big" id="c2">二階速解Ortega</span></p>
-<div class="container-fluid">
-    <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6">
-        <div class="col">
-            <div class="nocube">二階就是三階角塊
-                <script>AnimCube3("buttonbar=0&facelets=ylylllylywlwlllwlwrlrlllrlrolollloloblblllblbglglllglg")</script>
+<div class="row mx-0">
+    <div class="col-12 col-xl-4">
+        <p>二階就是三階角塊</p>
+        <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-2">
+            <div class="col">
+                <div class="nocube">
+                    <script>AnimCube3("buttonbar=0&facelets=ylylllylywlwlllwlwrlrlllrlrolollloloblblllblbglglllglg")</script>
+                </div>
             </div>
-        </div>
-        <div class="col">
-            <div class="nocube">　
-                <script>AnimCube2("buttonbar=0")</script>
+            <div class="col">
+                <div class="nocube">
+                    <script>AnimCube2("buttonbar=0")</script>
+                </div>
             </div>
         </div>
     </div>
-</div>
-<p class="mx-2"><i class="bi bi-1-square-fill pe-1"></i>底面</p>
-<div class="container-fluid">
-    <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6">
-        <div class="col">
-            <div class="cube">
-                <script>AnimCube2("move=U R2 U' R2'&facelets=llllwwwwllllllllllllllll")</script>
+    <div class="col-12 col-xl-8">
+        <p><i class="bi bi-1-square-fill pe-1"></i>底面</p>
+        <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4">
+            <div class="col">
+                <div class="cube">
+                    <script>AnimCube2("move=U R2 U' R2'&facelets=llllwwwwllllllllllllllll")</script>
+                </div>
             </div>
-        </div>
-        <div class="col">
-            <div class="cube">
-                <script>AnimCube2("move=R U R U' R2'&facelets=llllwwwwllllllllllllllll")</script>
+            <div class="col">
+                <div class="cube">
+                    <script>AnimCube2("move=R U R U' R2'&facelets=llllwwwwllllllllllllllll")</script>
+                </div>
             </div>
-        </div>
-        <div class="col">
-            <div class="cube">
-                <script>AnimCube2("move=F R U' R'&facelets=llllwwwwllllllllllllllll")</script>
+            <div class="col">
+                <div class="cube">
+                    <script>AnimCube2("move=F R U' R'&facelets=llllwwwwllllllllllllllll")</script>
+                </div>
             </div>
         </div>
     </div>
 </div>
 <p class="mx-2"><i class="bi bi-2-square-fill pe-1"></i>OLL</p>
-<div class="container-fluid">
-    <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6">
-        <div class="col">　
-            <div class="cube">
-                <script>AnimCube2("move=R U' L' U R' U' L&facelets=yyyywwwwllllllllllllllll")</script>
-            </div>
+<div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6 mx-0">
+    <div class="col">　
+        <div class="cube">
+            <script>AnimCube2("move=R U' L' U R' U' L&facelets=yyyywwwwllllllllllllllll")</script>
         </div>
-        <div class="col">　
-            <div class="cube">
-                <script>AnimCube2("move=L' U R U' L U R'&facelets=yyyywwwwllllllllllllllll")</script>
-            </div>
+    </div>
+    <div class="col">　
+        <div class="cube">
+            <script>AnimCube2("move=L' U R U' L U R'&facelets=yyyywwwwllllllllllllllll")</script>
         </div>
-        <div class="col">Ortega獨有
-            <div class="cube">
-                <script>AnimCube2("move=R2 U2 R U2 R2&facelets=yyyywwwwllllllllllllllll")</script>
-            </div>
+    </div>
+    <div class="col">Ortega獨有
+        <div class="cube">
+            <script>AnimCube2("move=R2 U2 R U2 R2&facelets=yyyywwwwllllllllllllllll")</script>
         </div>
-        <div class="col">　
-            <div class="cube">
-                <script>AnimCube2("move=F R U R' U' R U R' U' F'&facelets=yyyywwwwllllllllllllllll")</script>
-            </div>
+    </div>
+    <div class="col">　
+        <div class="cube">
+            <script>AnimCube2("move=F R U R' U' R U R' U' F'&facelets=yyyywwwwllllllllllllllll")</script>
         </div>
-        <div class="col">　
-            <div class="cube">
-                <script>AnimCube2("move=R U R' U' R' F R F'&facelets=yyyywwwwllllllllllllllll")</script>
-            </div>
+    </div>
+    <div class="col">　
+        <div class="cube">
+            <script>AnimCube2("move=R U R' U' R' F R F'&facelets=yyyywwwwllllllllllllllll")</script>
         </div>
-        <div class="col">　
-            <div class="cube">
-                <script>AnimCube2("move=F R U' R' U' R U R' F'&facelets=yyyywwwwllllllllllllllll")</script>
-            </div>
+    </div>
+    <div class="col">　
+        <div class="cube">
+            <script>AnimCube2("move=F R U' R' U' R U R' F'&facelets=yyyywwwwllllllllllllllll")</script>
         </div>
-        <div class="col">　
-            <div class="cube">
-                <script>AnimCube2("move=F R U R' U' F'&facelets=yyyywwwwllllllllllllllll")</script>
-            </div>
+    </div>
+    <div class="col">　
+        <div class="cube">
+            <script>AnimCube2("move=F R U R' U' F'&facelets=yyyywwwwllllllllllllllll")</script>
         </div>
     </div>
 </div>
 <p class="mx-2"><i class="bi bi-3-square-fill pe-1"></i>PBL</p>
-<div class="container-fluid">
-    <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6">
-        <div class="col">對角
-            <div class="cube">
-                <script>AnimCube2("move=R U2 R' U' R U2 L' U R' U' L")</script>
-            </div>
+<div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6 mx-0">
+    <div class="col">對角
+        <div class="cube">
+            <script>AnimCube2("move=R U2 R' U' R U2 L' U R' U' L")</script>
         </div>
-        <div class="col">斜角
-            <div class="cube">
-                <script>AnimCube2("move=F R U' R' U' R U R' F' R U R' U' R' F R F'")</script>
-            </div>
+    </div>
+    <div class="col">斜角
+        <div class="cube">
+            <script>AnimCube2("move=F R U' R' U' R U R' F' R U R' U' R' F R F'")</script>
         </div>
-        <div class="col">斜角/斜角
-            <div class="cube">
-                <script>AnimCube2("move=R2 F2 R2")</script>
-            </div>
+    </div>
+    <div class="col">斜角/斜角
+        <div class="cube">
+            <script>AnimCube2("move=R2 F2 R2")</script>
         </div>
-        <div class="col">斜角/對角
-            <div class="cube">
-                <script>AnimCube2("move=R2 U R2 U' R2 U R2 U' R2")</script>
-            </div>
+    </div>
+    <div class="col">斜角/對角
+        <div class="cube">
+            <script>AnimCube2("move=R2 U R2 U' R2 U R2 U' R2")</script>
         </div>
-        <div class="col">對角/斜角
-            <div class="cube">
-                <script>AnimCube2("move=R' F R' F2 R U' R")</script>
-            </div>
+    </div>
+    <div class="col">對角/斜角
+        <div class="cube">
+            <script>AnimCube2("move=R' F R' F2 R U' R")</script>
         </div>
-        <div class="col">對角/對角
-            <div class="cube">
-                <script>AnimCube2("move=R2 U' B2 U2 R2 U' R2")</script>
-            </div>
+    </div>
+    <div class="col">對角/對角
+        <div class="cube">
+            <script>AnimCube2("move=R2 U' B2 U2 R2 U' R2")</script>
         </div>
     </div>
 </div>
 <p><span class="big" id="c3">四階</span></p>
-<div class="container-fluid">
-    <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6">
-        <div class="col">
-            <div class="nocube">四階降階就是三階
-                <script>AnimCube4("buttonbar=0&facelets=4ll4lddllddl4ll44ll4lddllddl4ll44ll4lddllddl4ll44ll4lddllddl4ll44ll4lddllddl4ll44ll4lddllddl4ll4")</script>
+<div class="row row-cols-1 row-cols-lg-2 row-cols-xl-3 mx-0">
+    <div class="col">
+        <p style="text-align: left">四階降階就是三階</p>
+        <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-2">
+            <div class="col">　
+                <div class="nocube">
+                    <script>AnimCube4("buttonbar=0&facelets=4ll4lddllddl4ll44ll4lddllddl4ll44ll4lddllddl4ll44ll4lddllddl4ll44ll4lddllddl4ll44ll4lddllddl4ll4")</script>
+                </div>
             </div>
-        </div>
-        <div class="col">
-            <div class="nocube">　
-                <script>AnimCube3("buttonbar=0&facelets=4l4ldl4l44l4ldl4l44l4ldl4l44l4ldl4l44l4ldl4l44l4ldl4l4")</script>
-            </div>
-        </div>
-    </div>
-</div>
-<p class="mx-2"><i class="bi bi-1-square-fill pe-1"></i>組中心(最後2組)<i class="bi bi-lightbulb ms-2"></i>照顏色相對位置</p>
-<div class="container-fluid">
-    <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6">
-        <div class="col">
-            <div class="cube">
-                <script>AnimCube4("hint=0&move=r U' r'&facelets=lllllyyllyyllllllllll44ll44llllllllll77ll77llllllllll66ll66llllllllll99ll99llllllllll88ll88lllll")</script>
-            </div>
-        </div>
-        <div class="col">
-            <div class="cube">
-                <script>AnimCube4("hint=0&move=r U2 r'&facelets=lllllyyllyyllllllllll44ll44llllllllll77ll77llllllllll66ll66llllllllll99ll99llllllllll88ll88lllll")</script>
+            <div class="col">　
+                <div class="nocube">
+                    <script>AnimCube3("buttonbar=0&facelets=4l4ldl4l44l4ldl4l44l4ldl4l44l4ldl4l44l4ldl4l44l4ldl4l4")</script>
+                </div>
             </div>
         </div>
     </div>
-</div>
-<p class="mx-2"><i class="bi bi-2-square-fill pe-1"></i>組邊塊(最後2組)</p>
-<div class="container-fluid">
-    <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6">
-        <div class="col">斜角變對角
-            <div class="cube">
-                <script>AnimCube4("initmove=2D R U R' F R' F' R 2D'&move=R U R' F R' F' R&facelets=lddld55dd55dlddllddld44dd44dlddllrrld77dd77dlrrllddld66dd66dlddllddlb99db99dlddllggld88dd88dlddl")</script>
+    <div class="col">
+        <p style="text-align: left"><i class="bi bi-1-square-fill pe-1"></i>組中心(最後2組)<i
+                class="bi bi-lightbulb ms-2"></i>照顏色相對位置
+        </p>
+        <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-2">
+            <div class="col">L型
+                <div class="cube">
+                    <script>AnimCube4("hint=0&move=r U' r'&facelets=lllllyyllyyllllllllll44ll44llllllllll77ll77llllllllll66ll66llllllllll99ll99llllllllll88ll88lllll")</script>
+                </div>
             </div>
-        </div>
-        <div class="col">對角
-            <div class="cube">
-                <script>AnimCube4("move=d R U R' F R' F' R d'&facelets=lddld55dd55dlddllddld44dd44dlddllrrld77dd77dlrrllddld66dd66dlddllddlb99db99dlddllggld88dd88dlddl")</script>
+            <div class="col">一型
+                <div class="cube">
+                    <script>AnimCube4("hint=0&move=r U2 r'&facelets=lllllyyllyyllllllllll44ll44llllllllll77ll77llllllllll66ll66llllllllll99ll99llllllllll88ll88lllll")</script>
+                </div>
             </div>
         </div>
     </div>
-</div>
-<p class="mx-2"><i class="bi bi-3-square-fill pe-1"></i>特殊狀況</p>
-<div class="container-fluid">
-    <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6">
-        <div class="col">OLL Parity
-            <div class="cube">
-                <script>AnimCube4("move=r2 B2 U2 l U2 r' U2' r U2 F2 r F2 l' B2 r2&facelets=yyyyyyyyyyyyyyyywwwwwwwwwwwwwwwwlrrrlrrrlrrrlrrrlooolooolooolooollllbbbbbbbbbbbblggglggglggglggg")</script>
+    <div class="col">
+        <p style="text-align: left"><i class="bi bi-2-square-fill pe-1"></i>組邊塊(最後2組)</p>
+        <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-2">
+            <div class="col">斜角變對角
+                <div class="cube">
+                    <script>AnimCube4("initmove=2D R U R' F R' F' R 2D'&move=R U R' F R' F' R&facelets=lddld55dd55dlddllddld44dd44dlddllrrld77dd77dlrrllddld66dd66dlddllddlb99db99dlddllggld88dd88dlddl")</script>
+                </div>
+            </div>
+            <div class="col">對角
+                <div class="cube">
+                    <script>AnimCube4("move=d R U R' F R' F' R d'&facelets=lddld55dd55dlddllddld44dd44dlddllrrld77dd77dlrrllddld66dd66dlddllddlb99db99dlddllggld88dd88dlddl")</script>
+                </div>
             </div>
         </div>
-        <div class="col">PLL Parity
-            <div class="cube">
-                <script>AnimCube4("move=2R2 U2 2R2 u2 2R2 2U2")</script>
+    </div>
+    <div class="col">
+        <p style="text-align: left"><i class="bi bi-3-square-fill pe-1"></i>特殊狀況</p>
+        <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-2">
+            <div class="col">OLL Parity
+                <div class="cube">
+                    <script>AnimCube4("move=r2 B2 U2 l U2 r' U2' r U2 F2 r F2 l' B2 r2&facelets=yyyyyyyyyyyyyyyywwwwwwwwwwwwwwwwlrrrlrrrlrrrlrrrlooolooolooolooollllbbbbbbbbbbbblggglggglggglggg")</script>
+                </div>
+            </div>
+            <div class="col">PLL Parity
+                <div class="cube">
+                    <script>AnimCube4("move=2R2 U2 2R2 u2 2R2 2U2")</script>
+                </div>
             </div>
         </div>
     </div>
 </div>
 <p><span class="big" id="c4">高階</span></p>
 <p class="mx-2"><i class="bi bi-1-square-fill pe-1"></i>組中心<i class="bi bi-lightbulb ms-2"></i>通用公式</p>
-<div class="container-fluid">
-    <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6">
-        <div class="col text-center">Commutator
-            <img class="att"
-                src="https://php.tsailun.cc.cd/visualcube.php?bg=t&fmt=svg&pzl=5&size=50&arw=F8U8-s9,U8F6-s8,F6F8-s8&ac=0cf&r=y45x-30&sch=y,g,r,C4C400,00AA00,C40000&fd=ooooooddfoodddoodddoooooooooooollloollloollloooooooooooofbuoobbboobbboooooo">
+<div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6 mx-0">
+    <div class="col text-center">Commutator
+        <img class="att"
+            src="https://php.tsailun.cc.cd/visualcube.php?bg=t&fmt=svg&pzl=5&size=50&arw=F8U8-s9,U8F6-s8,F6F8-s8&ac=0cf&sch=y,g,r,C4C400,00AA00,C40000&fd=ooooooddfoodddoodddoooooooooooollloollloollloooooooooooofbuoobbboobbboooooo">
+    </div>
+    <div class="col">公式：ABA'B'
+        <div class="cube">
+            <script>AnimCube5("hint=0&move=r U' l' U r' U' l U&facelets=llllll555ll555ll55yllllllllllll444ll444ll444llllllllllllr77ll777llr77llllllllllll666ll666ll666llllllllllll999ll999ll999llllllllllll888ll888ll888llllll")</script>
         </div>
-        <div class="col">公式：ABA'B'
-            <div class="cube">
-                <script>AnimCube5("hint=0&move=r U' l' U r' U' l U&facelets=llllll555ll555ll55yllllllllllll444ll444ll444llllllllllllr77ll777llr77llllllllllll666ll666ll666llllllllllll999ll999ll999llllllllllll888ll888ll888llllll")</script>
-            </div>
+    </div>
+    <div class="col">AB：造一條bar藏起來
+        <div class="cube">
+            <script>AnimCube5("hint=0&initrevmove=r' F' l F r F' l' U&move=r U' l' U&facelets=llllll55yll55yll55yllllllllllll444ll444ll444llllllllllll777ll777ll777llllllllllll666ll666ll666llllllllllll999ll999ll999llllllllllll888ll888ll888llllll")</script>
         </div>
-        <div class="col">AB：造一條bar藏起來
-            <div class="cube">
-                <script>AnimCube5("hint=0&initrevmove=r' F' l F r F' l' U&move=r U' l' U&facelets=llllll55yll55yll55yllllllllllll444ll444ll444llllllllllll777ll777ll777llllllllllll666ll666ll666llllllllllll999ll999ll999llllllllllll888ll888ll888llllll")</script>
-            </div>
+    </div>
+    <div class="col">A'B'：復原AB
+        <div class="cube">
+            <script>AnimCube5("hint=0&move=r' U' l U&facelets=llllll555ll555ll555llllllllllllwwwll444llwwwllllllllllll777ll777ll777llllllllllll666ll666ll666llllllllllll999ll999ll999llllllllllll888ll888ll888llllll")</script>
         </div>
-        <div class="col">A'B'：復原AB
-            <div class="cube">
-                <script>AnimCube5("hint=0&move=r' U' l U&facelets=llllll555ll555ll555llllllllllllwwwll444llwwwllllllllllll777ll777ll777llllllllllll666ll666ll666llllllllllll999ll999ll999llllllllllll888ll888ll888llllll")</script>
-            </div>
+    </div>
+    <div class="col">EX<i class="bi bi-1-circle"></i>
+        <div class="cube">
+            <script>AnimCube5("hint=0&move=M' U' l' U M U' l U&facelets=llllll555ll555ll5y5llllllllllll444ll444ll444llllllllllll7r7llr77ll777llllllllllll666ll666ll666llllllllllll999ll999ll999llllllllllll888ll888ll888llllll")</script>
         </div>
-        <div class="col">EX<i class="bi bi-1-circle"></i>
-            <div class="cube">
-                <script>AnimCube5("hint=0&move=M' U' l' U M U' l U&facelets=llllll555ll555ll5y5llllllllllll444ll444ll444llllllllllll7r7llr77ll777llllllllllll666ll666ll666llllllllllll999ll999ll999llllllllllll888ll888ll888llllll")</script>
-            </div>
-        </div>
-        <div class="col">EX<i class="bi bi-2-circle"></i>
-            <div class="cube">
-                <script>AnimCube5("hint=0&move=r U' M' U r' U' M U&facelets=llllll555ll55yll555llllllllllll444ll444ll444llllllllllll777llr77ll7r7llllllllllll666ll666ll666llllllllllll999ll999ll999llllllllllll888ll888ll888llllll")</script>
-            </div>
+    </div>
+    <div class="col">EX<i class="bi bi-2-circle"></i>
+        <div class="cube">
+            <script>AnimCube5("hint=0&move=r U' M' U r' U' M U&facelets=llllll555ll55yll555llllllllllll444ll444ll444llllllllllll777llr77ll7r7llllllllllll666ll666ll666llllllllllll999ll999ll999llllllllllll888ll888ll888llllll")</script>
         </div>
     </div>
 </div>
-<p class="mx-2"><i class="bi bi-1-square-fill pe-1"></i>組邊塊<i class="bi bi-lightbulb ms-2"></i>剩一邊就是OLL Parity</p>
-<div class="container-fluid">
-    <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6">
-        <div class="col">
-            <div class="cube">
-                <script>AnimCube5("move=r2 B2 U2 l U2 r' U2' r U2 F2 r F2 l' B2 r2&facelets=lyyyld555dd555dd555dldddlldddld444dd444dd444dldddlldddlr777dr777dr777dldddlldddld666dd666dd666dldddlldddld999dd999dd999dldddlldddld888dd888dd888dldddl")</script>
-            </div>
+<p class="mx-2"><i class="bi bi-2-square-fill pe-1"></i>組邊塊<i class="bi bi-lightbulb ms-2"></i>剩一邊就是OLL Parity</p>
+<div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6 mx-0">
+    <div class="col">
+        <div class="cube">
+            <script>AnimCube5("move=r2 B2 U2 l U2 r' U2' r U2 F2 r F2 l' B2 r2&facelets=lyyyld555dd555dd555dldddlldddld444dd444dd444dldddlldddlr777dr777dr777dldddlldddld666dd666dd666dldddlldddld999dd999dd999dldddlldddld888dd888dd888dldddl")</script>
         </div>
     </div>
 </div>

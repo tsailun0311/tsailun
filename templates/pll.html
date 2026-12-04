@@ -3,29 +3,31 @@
 <script src="{{ url_for('static', filename='js/AnimCube3.js') }}" type="text/javascript"></script>
 {% endblock %}
 {% block content %}
-<div class="container">
-	<div class="row px-2">
-		{% for i in demo %}
-		<div class="col col-4 col-sm-3 col-lg-2 col-xxl-1 p-0">
-			<div class="menutable">
-				<a href="#c{{loop.index}}">{{i.title}}型</a>
-			</div>
+<div class="row px-2 mx-0">
+	{% for i in demo %}
+	<div class="col col-4 col-sm-3 col-lg-2 col-xxl-1 p-0">
+		<div class="menutable">
+			<a href="#c{{loop.index}}">{{i.title}}型</a>
 		</div>
-		{% endfor %}
 	</div>
+	{% endfor %}
 </div>
 {% for cat in demo %}
-<p><span class="big" id="c{{loop.index}}">{{cat.title}}型</span></p>
-<div class="container-fluid">
-	<div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6">
-		{% for name, move in cat.perms %}
-		<div class="col">{{name}}-perm
-			<div class="cube">
-				<script>AnimCube3("move={{move|safe}}")</script>
+{% if 4 == loop.index %} <div class="row row-cols-1 row-cols-lg-2 row-cols-xl-3 mx-0">{% endif %}
+	{% if 4 <= loop.index <=6 %} <div class="col">{% endif %}
+		<p {% if 4 <=loop.index <=6 %}style="text-align: left" {% else %}class="mx-2" {% endif %}><span class="big"
+				id="c{{loop.index}}">{{cat.title}}型</span></p>
+		<div
+			class="row row-cols-2 row-cols-sm-3 {% if 4 <= loop.index <= 6 %}row-cols-lg-2{% else %}row-cols-lg-4 row-cols-xl-6 mx-0{% endif %}">
+			{% for name, move in cat.perms %}
+			<div class="col">{{name}}-perm
+				<div class="cube">
+					<script>AnimCube3("move={{move|safe}}")</script>
+				</div>
 			</div>
+			{% endfor %}
 		</div>
-		{% endfor %}
-	</div>
-</div>
+		{% if 4 <= loop.index <=6 %}</div>{% endif %}
+			{% if 6 == loop.index %}</div>{% endif %}
 {% endfor %}
 {% endblock %}

@@ -79,7 +79,6 @@
                     <li><a class="me-2" href="https://github.com/cubing/AnimCubeJS"><i
                                 class="bi bi-1-circle pe-1"></i>AnimCubeJS</a>
                         <a href="https://github.com/Cride5/visualcube"><i class="bi bi-2-circle pe-1"></i>Visualcube</a>
-                        <a class="me-2" href="https://github.com/tdecker91/visualcube">(js版)</a>
                         <a class="me-2" href="https://experiments.cubing.net/cubing.js/"><i
                                 class="bi bi-3-circle pe-1"></i>Cubing.js</a>
                     </li>
@@ -94,14 +93,14 @@
         </button>
         <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
             <div class="accordion-body">
-                <i class="bi bi-1-circle pe-1"></i>角塊：所有角落，有<strong>8</strong>塊，每塊<strong>三個顏色</strong><br>
-                <i class="bi bi-2-circle pe-1"></i>邊塊：角塊間的塊，有<strong>12</strong>塊，每塊<strong>兩個顏色</strong><br>
-                <i class="bi bi-3-circle pe-1"></i>中心塊：每面中心，有<strong>6</strong>塊，每塊<strong>一個顏色</strong><br>
-                <i class="bi bi-4-circle pe-1"></i>層<br>
-                　<i class="bi bi-dot"></i>底層：會被<strong>D</strong>own轉動到的方塊<br>
-                　<i class="bi bi-dot"></i>中間層：會被<strong>E</strong>quator轉動到的方塊<br>
-                　<i class="bi bi-dot"></i>頂層：會被<strong>U</strong>p轉動到的方塊
                 <div class="container">
+                    <i class="bi bi-1-circle pe-1"></i>角塊：所有角落，有<strong>8</strong>塊，每塊<strong>三個顏色</strong><br>
+                    <i class="bi bi-2-circle pe-1"></i>邊塊：角塊間的塊，有<strong>12</strong>塊，每塊<strong>兩個顏色</strong><br>
+                    <i class="bi bi-3-circle pe-1"></i>中心塊：每面中心，有<strong>6</strong>塊，每塊<strong>一個顏色</strong><br>
+                    <i class="bi bi-4-circle pe-1"></i>層<br>
+                    　<i class="bi bi-dot"></i>底層：會被<strong>D</strong>own轉動到的方塊<br>
+                    　<i class="bi bi-dot"></i>中間層：會被<strong>E</strong>quator轉動到的方塊<br>
+                    　<i class="bi bi-dot"></i>頂層：會被<strong>U</strong>p轉動到的方塊
                     <div class="row row-cols-3 row-cols-md-6">
                         <div class="col">角塊
                             <img src="{{ visualcube }}&fc=ylylllylyglglllglgrlrlllrlr">
@@ -122,9 +121,7 @@
                             <img src="{{ visualcube }}&fc=ddddddddddddlllllldddllllll">
                         </div>
                     </div>
-                </div>
-                <i class="bi bi-5-circle pe-1"></i>轉動代號：大寫表示該面面對自己順時針轉90&#176;
-                <div class="container">
+                    <i class="bi bi-5-circle pe-1"></i>轉動代號：大寫表示該面面對自己順時針轉90&#176;
                     <div class="row row-cols-3 row-cols-md-6">
                         <div class="col"><strong>R</strong>ight
                             <img src="{{ visualcube }}&sch=llllll&arw=F8U5F2-i10-r">
@@ -154,9 +151,7 @@
                             <img src="{{ visualcube }}&sch=llllll&arw=U3R4U5-i10-r">
                         </div>
                     </div>
-                </div>
-                　加'是逆時針，加2是轉180&#176;，小寫是轉兩層
-                <div class="container">
+                    　加'是逆時針，加2是轉180&#176;，小寫是轉兩層
                     <div class="row row-cols-3 row-cols-md-6">
                         <div class="col">R<strong>'</strong>
                             <img src="{{ visualcube }}&sch=llllll&arw=U2F5U8-i10-y">
@@ -168,9 +163,7 @@
                             <img src="{{ visualcube }}&sch=llllll&arw=U6R3U8-i10-r,U3R4U5-i10-y">
                         </div>
                     </div>
-                </div>
-                　x、y、z是整顆翻轉
-                <div class="container">
+                    　x、y、z是整顆翻轉
                     <div class="row row-cols-3 row-cols-md-6">
                         <div class="col">x
                             <img src="{{ visualcube }}&sch=llllll&arw=F6F0,F7F1,F8F2&ac=g">
@@ -182,9 +175,7 @@
                             <img src="{{ visualcube }}&sch=llllll&arw=U0U2,U3U5,U6U8&ac=g">
                         </div>
                     </div>
-                </div>
-                <i class="bi bi-6-circle pe-1"></i>視角：根據能看到的面命名視角，通常使用UFR視角，眼睛從箭頭方向看去。
-                <div class="container">
+                    <i class="bi bi-6-circle pe-1"></i>視角：根據能看到的面命名視角，通常使用UFR視角，眼睛從箭頭方向看去。
                     <div class="row row-cols-3 row-cols-md-6">
                         <div class="col">UFR視角
                             <img src="{{ visualcube }}&sch=ygrwbo&co=0&fo=40&arw=F4B4-b">
@@ -371,8 +362,8 @@
                 將三階魔方打亂後，所需最小還原步數
                 <table>
                     <tr>
-                        <td>步數</td>
-                        <td>需要此步數的狀態總數</td>
+                        <td>所需步數</td>
+                        <td>狀態數</td>
                     </tr>
                     {% for i in range(21) %}
                     <tr>
@@ -411,8 +402,8 @@
                 </math>
                 <table>
                     <tr>
-                        <td>步數</td>
-                        <td>需要此步數的狀態總數</td>
+                        <td>所需步數</td>
+                        <td>狀態數</td>
                         <td>發生機率(%)</td>
                     </tr>
                     {% for i in range(9) %}

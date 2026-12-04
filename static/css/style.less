@@ -157,9 +157,25 @@ strong {
 .nocube {
 	max-width: 181px;
 	max-height: 181px;
-	height: 50vw;
+	height: 44vw;
 	width: 100%;
 	margin: 0 auto 5px auto;
+}
+@media screen and (min-width: 576px) and (max-width: 767px) {
+	.cube {
+		height: 181px;
+	}
+	.nocube {
+		height: 156px;
+	}
+}
+@media screen and (min-width: 1200px) {
+	.cube {
+		height: 190px;
+	}
+	.nocube {
+		height: 165px;
+	}
 }
 .progress {
 	height: 22px;
