@@ -7,7 +7,7 @@
 <script src="{{ url_for('static', filename='js/AnimCube5.js') }}" type="text/javascript"></script>
 {% endblock %}
 {% block content %}
-<div class="row px-2 mx-0">
+<div class="row px-2 mx-0 pt-2">
     {% for i in range(menu2|length) %}
     <div class="col col-4 col-sm-3 col-lg-2 col-xxl-1 p-0">
         <div class="menutable">
@@ -16,7 +16,11 @@
     </div>
     {% endfor %}
 </div>
-<p><span class="big" id="c1">特殊造型</span></p>
+<div class="d-flex align-items-center my-2">
+  <hr class="col-1 border-primary opacity-50">
+  <span class="px-3 fw-bold text-primary fs-6" id="c1">特殊造型</span>
+  <hr class="flex-grow-1 border-primary opacity-50">
+</div>
 <div class="row row-cols-1 row-cols-lg-2 row-cols-xl-3 mx-0">
     <div class="col">
         <p style="text-align: left"><i class="bi bi-1-square-fill pe-1"></i>中心有方向型</p>
@@ -49,7 +53,11 @@
         </div>
     </div>
 </div>
-<p><span class="big" id="c2">二階速解Ortega</span></p>
+<div class="d-flex align-items-center my-2">
+  <hr class="col-1 border-primary opacity-50">
+  <span class="px-3 fw-bold text-primary fs-6" id="c2">二階速解Ortega</span>
+  <hr class="flex-grow-1 border-primary opacity-50">
+</div>
 <div class="row mx-0">
     <div class="col-12 col-xl-4">
         <p>二階就是三階角塊</p>
@@ -158,7 +166,11 @@
         </div>
     </div>
 </div>
-<p><span class="big" id="c3">四階</span></p>
+<div class="d-flex align-items-center my-2">
+  <hr class="col-1 border-primary opacity-50">
+  <span class="px-3 fw-bold text-primary fs-6" id="c3">四階</span>
+  <hr class="flex-grow-1 border-primary opacity-50">
+</div>
 <div class="row row-cols-1 row-cols-lg-2 row-cols-xl-3 mx-0">
     <div class="col">
         <p style="text-align: left">四階降階就是三階</p>
@@ -223,7 +235,11 @@
         </div>
     </div>
 </div>
-<p><span class="big" id="c4">高階</span></p>
+<div class="d-flex align-items-center my-2">
+  <hr class="col-1 border-primary opacity-50">
+  <span class="px-3 fw-bold text-primary fs-6" id="c4">高階</span>
+  <hr class="flex-grow-1 border-primary opacity-50">
+</div>
 <p class="mx-2"><i class="bi bi-1-square-fill pe-1"></i>組中心<i class="bi bi-lightbulb ms-2"></i>通用公式</p>
 <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6 mx-0">
     <div class="col text-center">Commutator
@@ -256,9 +272,14 @@
         </div>
     </div>
 </div>
-<p class="mx-2"><i class="bi bi-2-square-fill pe-1"></i>組邊塊<i class="bi bi-lightbulb ms-2"></i>剩一邊就是OLL Parity</p>
+<p class="mx-2"><i class="bi bi-2-square-fill pe-1"></i>組邊塊</p>
 <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6 mx-0">
     <div class="col">
+        <div class="cube">　
+            <script>AnimCube5("move=u' R U R' F R' F' R u&facelets=ldddld555dd555dd555dldddlldddld444dd444dd444dldddllrrrld777dd777dd777dlrrrlldddld666dd666dd666dldddlldddlb999db999db999dldddllgggld888dd888dd888dldddl")</script>
+        </div>
+    </div>
+    <div class="col">剩一邊：OLL Parity
         <div class="cube">
             <script>AnimCube5("move=r2 B2 U2 l U2 r' U2' r U2 F2 r F2 l' B2 r2&facelets=lyyyld555dd555dd555dldddlldddld444dd444dd444dldddlldddlr777dr777dr777dldddlldddld666dd666dd666dldddlldddld999dd999dd999dldddlldddld888dd888dd888dldddl")</script>
         </div>

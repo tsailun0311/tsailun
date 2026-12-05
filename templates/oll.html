@@ -4,7 +4,7 @@
 <script src="{{ url_for('static', filename='js/AnimCube3.js') }}" type="text/javascript"></script>
 {% endblock %}
 {% block content %}
-<div class="row px-2 mx-0">
+<div class="row px-2 mx-0 pt-2">
     {% for i in range(menu2|length) %}
     <div class="col col-4 col-sm-3 col-lg-2 col-xxl-1 p-0">
         <div class="menutable">
@@ -13,7 +13,11 @@
     </div>
     {% endfor %}
 </div>
-<p><span class="big" id="c1">十字型</span></p>
+<div class="d-flex align-items-center my-2">
+  <hr class="col-1 border-primary opacity-50">
+  <span class="px-3 fw-bold text-primary fs-6" id="c1">十字型</span>
+  <hr class="flex-grow-1 border-primary opacity-50">
+</div>
 <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6 mx-0">
     <div class="col">01
         <div class="cube">
@@ -51,7 +55,11 @@
         </div>
     </div>
 </div>
-<p><span class="big" id="c2">T字型&風箏型</span></p>
+<div class="d-flex align-items-center my-2">
+  <hr class="col-1 border-primary opacity-50">
+  <span class="px-3 fw-bold text-primary fs-6" id="c2">T字型&風箏型</span>
+  <hr class="flex-grow-1 border-primary opacity-50">
+</div>
 <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6 mx-0">
     <div class="col">08 sexy move(SM)
         <div class="cube">
@@ -74,7 +82,11 @@
         </div>
     </div>
 </div>
-<p><span class="big" id="c3">SM衍生</span></p>
+<div class="d-flex align-items-center my-2">
+  <hr class="col-1 border-primary opacity-50">
+  <span class="px-3 fw-bold text-primary fs-6" id="c3">SM衍生</span>
+  <hr class="flex-grow-1 border-primary opacity-50">
+</div>
 <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 row-cols-xl-6 mx-0">
     <div class="col">12
         <div class="cube">

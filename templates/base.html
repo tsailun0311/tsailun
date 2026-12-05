@@ -36,7 +36,7 @@
 			{% endfor %}
 		</ul>
 	</div>
-	<div id="mainer" class="container">
+	<div id="mainer" class="{{ container_class | default('container') }}">
 		{% block content %}{% endblock %}
 	</div>
 	<script>
